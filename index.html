@@ -225,6 +225,11 @@ const SCL={min:[0,2,3,5,7,8,10],maj:[0,2,4,5,7,9,11],phr:[0,1,4,5,7,8,10],mix:[0
 const BGM_BALLAD={name:'황혼의 휘파람',bpm:92,root:57,sc:'hmi',ch:'0m 0m 5m 0m 8M 10M 7M 7M 0m 3M 5m 0m 8M 7M 0m 7M',mel:'5 _ _ _ 8 _ 7 _ 5 _ _ _ - - 3 4 4 _ _ 6 _ _ 5 4 3 _ _ _ _ _ - - 3 _ 4 _ 6 _ 8 _ 9 _ _ 8 _ _ 7 6 7 _ _ _ _ _ 5 _ 7 _ _ _ - - - - 8 _ _ _ 10 _ 9 8 10 _ _ _ 12 _ _ _ 11 _ _ 10 _ _ 9 _ 8 _ _ _ _ _ - - 6 _ _ 8 _ _ 10 _ 9 _ _ _ 7 _ _ _ 8 _ _ _ _ _ 5 _ 7 _ _ _ - - - -',mi:'whistle',mv:.11,mel2:'- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 5 4 - - - - - - - - - - - - - - - - - - - - - - - - - - - - 5 4 3 2 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 8 9 - - - - - - - - - - - - - - - - - - - - - - - - - - - - 5 6 7 _',mi2:'twang',mv2:.1,bp:'x.xxx.xx',pad:1,padi:'choir',hits:'x...x...',dr:{kick:'x.....x.',wood:'..x...x.',shaker:'x.x.x.x.',whip:'......x.'},whipEvery:8};
 const BGM_GALLOP={name:'말발굽 행진',bpm:150,root:52,sc:'min',ch:'0m 0m 8M 10M 0m 0m 5m 7M 3M 10M 0m 8M 5m 10M 7M 7M',mel:'1 _ 1 3 5 _ 5 _ 6 5 4 5 _ _ - - 6 _ 6 5 6 _ 8 _ 7 _ 6 _ 5 _ _ _ 1 _ 1 3 5 _ 8 _ 7 6 5 6 _ _ - - 4 _ 6 _ 8 _ 6 _ 5 _ _ _ _ _ - - 3 _ 5 _ 8 _ 10 _ 9 _ 8 _ 7 _ _ _ 8 _ _ 7 8 _ 5 _ 6 _ _ _ _ _ - - 4 _ 6 _ 8 _ 11 _ 10 _ 9 _ 7 _ _ _ 9 _ _ _ 8 7 6 _ 5 _ _ _ - - - -',mi:'trumpet',mv:.075,mel2:'- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 1 _ 3 _ 6 _ 8 _ 7 _ 6 _ 5 _ _ _ 6 _ _ 5 6 _ 3 _ 4 _ _ _ _ _ - - 2 _ 4 _ 6 _ 9 _ 8 _ 7 _ 5 _ _ _ 7 _ _ _ 6 5 4 _ 3 _ _ _ - - - -',mi2:'trumpet',mv2:.05,bp:'x.xxx.xx',arp:'banjo',ap:'xxxxxxxx',hits:'x.x.....',dr:{kick:'x...x...',tom:'..x...x.',snare:'....x..x',shaker:'xxxxxxxx',whip:'.......x'},whipEvery:4};
 const BGM_SALOON={name:'선인장 살롱 스윙',bpm:118,swing:1,root:55,sc:'mix',ch:'0M 0M 5M 10M 0M 9m 2m 7M 5M 5M 0M 9m 2m 7M 0M 0M',mel:'1 _ 3 5 _ 3 5 _ 6 5 3 _ 1 _ - - 4 _ 6 _ 8 _ 6 _ 7 _ 6 _ 4 _ _ _ 1 _ 3 5 _ 3 5 _ 6 _ 8 _ 6 5 3 _ 2 _ 4 _ 6 _ 5 _ 5 _ _ _ - - 3 4 4 _ 6 _ 8 _ _ 6 8 _ 9 _ 8 _ 6 _ 5 _ _ 3 _ _ 1 _ 3 _ 5 _ 6 _ _ _ 2 _ 4 _ 6 _ 4 _ 5 _ 2 _ 9 _ _ _ 8 _ 6 _ 5 _ 3 _ 1 _ _ _ - - - -',mi:'harm',mv:.17,mel2:'- - - - - - - - - - - - - - 5 6 - - - - - - - - - - - - - - 3 5 - - - - - - - - - - - - - - - - - - - - - - - - - - - - 9 8 7 _ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - 8 _ - - - - - - - - - - - - - - - - - - - - - - - - - - - - 5 3 2 _',mi2:'banjo',mv2:.12,bp:'x...x...',alt:1,stab:'..x...x.',dr:{kick:'x...x...',snare:'..x...x.',shaker:'xxxxxxxx',wood:'...x...x'}};
+const BGM_TITLE={name:'노을 진 지평선',bpm:62,root:50,sc:'hmi',vol:.55,ch:'0m 0m 8M 8M 3M 3M 7M 7M 0m 0m 5m 5m 8M 7M 0m 0m',
+  mel:'5 _ _ _ _ _ _ _ 4 _ 3 _ 1 _ _ _ 3 _ _ _ _ _ 4 _ 3 _ 1 _ - - - - 5 _ _ _ 6 _ 5 _ 3 _ _ _ _ _ - - 7 _ _ _ 6 _ 5 _ 4 _ _ _ _ _ - - 8 _ _ _ _ _ _ _ 7 _ 8 _ 10 _ _ _ 11 _ _ _ 10 _ 8 _ 7 _ _ _ _ _ - - 10 _ _ _ 8 _ 7 _ 5 _ _ _ 7 _ _ _ 8 _ _ _ _ _ _ _ _ _ _ _ - - - -',mi:'flute',mv:.045,
+  mel2:'1 _ _ _ _ _ _ _ - - - - - - - - 6 _ _ _ _ _ _ _ - - - - - - - - 3 _ _ _ _ _ _ _ - - - - - - - - 5 _ _ _ _ _ _ _ - - - - - - - - 1 _ _ _ _ _ _ _ - - - - - - - - 4 _ _ _ _ _ _ _ - - - - - - - - 6 _ _ _ _ _ _ _ 5 _ _ _ _ _ _ _ 1 _ _ _ _ _ _ _ - - - - - - - -',mi2:'choir',mv2:.016,
+  bp:'x.......',pad:1,arp:'pluck',ap:'x...x...',dr:{}};
+const MENU_S=['splash','title','records','board','profile','flagedit','opp','loadout','online','poster'];
 const TR={
   town_dusk:{bpm:104,root:57,sc:'hmi',ch:'0m 0m 8M 7M 0m 10M 8M 7M',mel:'1 _ _ 5 _ _ 8 _ 7 _ _ _ 5 _ - - 6 _ _ 5 _ _ 4 _ 5 _ _ _ - - 7 5 8 _ _ 10 _ _ 12 _ 11 _ 10 _ 9 _ 8 _ 6 _ _ 8 _ 6 5 4 5 _ _ _ 7 _ - -',mi:'twang',mv:.1,mel2:'- - - - - - - - - - - - - - 8 7 - - - - - - - - - - - - 5 _ _ _ - - - - - - - - - - - - - - 12 11 - - - - - - - - - - - - 12 _ _ _',mi2:'trumpet',mv2:.06,bp:'x.xxx.xx',pad:1,padi:'choir',hits:'x..x....',dr:{kick:'x...x.x.',snare:'..x...x.',shaker:'xxxxxxxx',whip:'......x.'},whipEvery:4},
   town_day:{bpm:132,root:52,sc:'min',ch:'0m 0m 8M 10M 0m 0m 8M 7M',mel:'1 _ 3 _ 5 _ 3 _ 4 _ 3 _ 1 _ - - 1 _ 3 _ 5 _ 6 _ 5 _ _ _ - - 5 4 8 _ 7 _ 5 _ 7 _ 8 _ 10 _ 8 _ 7 _ 6 _ 5 _ 4 _ 3 _ 2 _ _ _ 1 _ - -',mi:'whistle',mv:.1,mel2:'- - - - - - - - - - - - - - 5 4 - - - - - - - - 8 _ 7 _ 5 _ - - - - - - - - - - - - - - - - - - - - - - - - - - - - 5 _ _ _ 8 _ _ _',mi2:'trumpet',mv2:.045,bp:'x.xxx.xx',alt:1,arp:'twang',ap:'.x.x.x.x',hits:'x.......',dr:{kick:'x...x...',snare:'..x...x.',shaker:'x.x.x.x.',tom:'.......x',whip:'......x.'},whipEvery:8},
@@ -239,6 +244,7 @@ const TR={
   ruins:{bpm:66,root:50,sc:'hmi',ch:'0m 0m 8M 7M 0m 5m 7M 0m',mel:'1 _ 3 _ 5 _ 7 _ 8 _ _ _ 7 _ _ _ 6 _ _ 5 _ _ 3 _ 5 _ _ _ - - - - 3 _ 4 _ 5 _ 6 _ 7 _ _ _ 5 _ _ _ 6 _ 5 _ 4 _ 2 _ 1 _ _ _ - - - -',mi:'bell',mv:.06,bp:'x...x...',pad:1,dr:{}}
 };
 Object.assign(TR,{town_dusk:BGM_BALLAD,town_rain:Object.assign({},BGM_BALLAD,{bpm:84}),dune_night:Object.assign({},BGM_BALLAD,{bpm:86,root:55}),town_day:BGM_SALOON,railway:Object.assign({},BGM_SALOON,{bpm:124}),dune_day:Object.assign({},BGM_SALOON,{root:53,bpm:112}),ranch:BGM_GALLOP,canyon:Object.assign({},BGM_GALLOP,{root:50,bpm:140}),_gallop:BGM_GALLOP});
+TR._title=BGM_TITLE;
 Object.values(TR).forEach(tr=>{
   const tk=x=>x.trim().split(/\s+/).map(x=>x==='-'?0:x==='_'?-2:+x),m1=tk(tr.mel);tr.len=Math.max(64,Math.ceil(m1.length/8)*8);
   if(tr.mel2){tr.ml2=tk(tr.mel2);while(tr.ml2.length<tr.len)tr.ml2.push(0);tr.ml2.length=tr.len}
@@ -248,7 +254,7 @@ Object.values(TR).forEach(tr=>{
 const MUS={track:null,step:0,next:0};
 const mtof=m=>440*Math.pow(2,(m-69)/12);
 function deg(tr,d){const n=tr.scale.length;return tr.scale[(d-1)%n]+12*Math.floor((d-1)/n)}
-function setMusic(k){const tr=TR[k]||TR.town_dusk;if(MUS.track===tr)return;MUS.track=tr;MUS.step=0;if(AC){MUS.next=AC.currentTime+.15;if(musicOn){MUSG.gain.cancelScheduledValues(AC.currentTime);MUSG.gain.setValueAtTime(0.0001,AC.currentTime);MUSG.gain.linearRampToValueAtTime(.42,AC.currentTime+1.2)}}}
+function setMusic(k){if(k!=='_title'){MUS.want=k;if(MENU_S.includes(S))k='_title'}const tr=TR[k]||TR.town_dusk;if(MUS.track===tr)return;MUS.track=tr;MUS.step=0;if(AC){MUS.next=AC.currentTime+.15;if(musicOn){MUSG.gain.cancelScheduledValues(AC.currentTime);MUSG.gain.setValueAtTime(0.0001,AC.currentTime);MUSG.gain.linearRampToValueAtTime(.42*(tr.vol||1),AC.currentTime+(tr.vol?3:1.2))}}}
 function stepLen(tr,step){const e=60/tr.bpm/2;return tr.swing?(step%2===0?e*1.32:e*.68):e}
 function playStep(tr,step,t){
   const bar=Math.floor(step/8),pos=step%8,[cs,mn]=tr.chs[bar%tr.chs.length],e=60/tr.bpm/2;
@@ -269,7 +275,7 @@ function musicTick(){
   let guard=0;
   while(MUS.next<AC.currentTime+.25&&guard++<16){try{playStep(MUS.track,MUS.step,MUS.next)}catch(e){}MUS.next+=stepLen(MUS.track,MUS.step);MUS.step=(MUS.step+1)%(MUS.track.len||64)}
 }
-function toggleMusic(){musicOn=!musicOn;try{localStorage.setItem('duel-music',musicOn?'1':'0')}catch(e){}ac();if(AC){MUSG.gain.cancelScheduledValues(AC.currentTime);MUSG.gain.setValueAtTime(musicOn?.42:0,AC.currentTime);MUS.next=AC.currentTime+.1}}
+function toggleMusic(){musicOn=!musicOn;try{localStorage.setItem('duel-music',musicOn?'1':'0')}catch(e){}ac();if(AC){MUSG.gain.cancelScheduledValues(AC.currentTime);MUSG.gain.setValueAtTime(musicOn?.42*((MUS.track&&MUS.track.vol)||1):0,AC.currentTime);MUS.next=AC.currentTime+.1}}
 /* 신호수 목소리: 브라우저 영어 음성을 낮고 느리게 */
 let VOICE=null;
 const HAS_TTS=typeof speechSynthesis!=='undefined'&&typeof SpeechSynthesisUtterance!=='undefined';
@@ -433,18 +439,18 @@ function gReward(b){return Math.min(3000,100+Math.round(Math.max(0,b|0)*.1))}
 function startGhost(r){const rounds=gdec(r.gh);if(!rounds||r.id===UID||gTried(r.id))return;
   if(!ST.gday||ST.gday.d!==today())ST.gday={d:today(),ids:[]};ST.gday.ids.push(r.id);saveST();
   GHOST={id:r.id,nick:String(r.nick).slice(0,12),si:clamp(r.gsi|0,0,SKINS.length-1),bty:r.score|0,inf:clamp(r.inf|0,0,99),rounds,inj:false};
-  mode='oneshot';document.body.dataset.mode=mode;MATCHLD=resolveLoads(ST.load,{gun:GHOST.si,g:-1});startMatch(null)}
+  mode='oneshot';document.body.dataset.mode=mode;{const src=[Object.assign({},ST.load),{gun:GHOST.si,g:-1}];MATCHLD=Object.assign(resolveLoads(src[0],src[1]),{src})}startMatch(null)}
 function ghostTick(now){if(!GHOST||!['intro','walk','duel'].includes(S)||!P[1].alive)return;const ev=GHOST.rounds[(round-1)%GHOST.rounds.length];if(!ev)return;
   for(const e of ev){if(e.done)continue;let base=null;
     if(e.s===-1){if(S!=='intro'){e.done=true;continue}base=st}
     else if(e.s===10){if(S!=='duel')break;base=t10}
     else{if(S==='intro')break;if(S==='duel'){e.done=true;continue}if(stepN<e.s)break;base=e.s?STEPT[e.s]:w0;if(stepN>e.s){e.done=true;GHOST.inj=true;input(1,e.a,now);GHOST.inj=false;continue}}
     if(base==null||now-base<e.d)break;e.done=true;GHOST.inj=true;input(1,e.a,now);GHOST.inj=false}}
-function startTutorial(){mode='oneshot';document.body.dataset.mode=mode;TUT=true;MATCHLD=resolveLoads(ST.load,null);startMatch('easy')}
-function go(s){if(s!=='hunt')HUNT=null;if(s==='title'||s==='opp'||s==='online'||s==='board'){TUT=false;if(s!=='board'||S!=='poster')GHOST=null}S=s;st=NOW();if(window.__WEB_BUILD){try{if(s==='online')lobbyConnect();else if(s==='title'&&!net.on)lobbyLeave()}catch(e){}}if(s==='matchEnd')recordMatch();if(s==='hit')startSlow()}
+function startTutorial(){mode='oneshot';document.body.dataset.mode=mode;TUT=true;{const src=[Object.assign({},ST.load),null];MATCHLD=Object.assign(resolveLoads(src[0],src[1]),{src})}startMatch('easy')}
+function go(s){if(s!=='hunt')HUNT=null;try{if(MENU_S.includes(s))setMusic('_title');else if(MENU_S.includes(S)&&MUS.want){const w=MUS.want;S=s;setMusic(w)}}catch(e){}if(s==='title'||s==='opp'||s==='online'||s==='board'){TUT=false;if(s!=='board'||S!=='poster')GHOST=null}S=s;st=NOW();if(window.__WEB_BUILD){try{if(s==='online')lobbyConnect();else if(s==='title'&&!net.on)lobbyLeave()}catch(e){}}if(s==='matchEnd')recordMatch();if(s==='hit')startSlow()}
 /* ===== 결정적 순간 슬로모션 ===== */
 const VERSION='1.2.0';
-const NEWS=[['1.2.0','현상금 사냥','Bounty Hunt',[['새 모드 "수배범 사냥": 단서로 군중 속 범인을 찾아 먼저 쏴요','New mode "Outlaw Hunt": spot the outlaw in the crowd and outdraw them'],['고스트 현상수배: 랭킹에서 "도전" — 그 사람 최고 판의 움직임과 결투 (하루 한 번)','Ghost bounties: hit "Duel" in the ranking to face a player\'s best match (once a day)'],['랭킹이 현상금($)으로! 판돈을 걸고 이기면 가져가요','Ranking is now a $ bounty — win the pot'],['처음이면 메인화면 "연습" · 처음 5판은 10 전에 눌러도 경고만','New? Try "Practice" · first 5 matches: early presses only warn'],['필살기 10종 · 새 총잡이 5명 · 카우걸·무도가 새 디자인','10 unique specials · 5 new gunslingers · new looks'],['한방전: 페이크·날씨·도발 · 게이지전: S로 직접 다가가기','Quick draw: fakes, weather, taunts · Gauge: step in with S'],['기마전: 카운트 동안 울타리 병 맞히기(3개=아이템)','Horseback: shoot fence bottles during the count (3 = item)'],['업적 36개 추가 · 밸런스·버그 수정','36 new badges · balance & bug fixes']]],
+const NEWS=[['1.2.0','현상금 사냥','Bounty Hunt',[['새 모드 "수배범 사냥": 단서로 군중 속 범인을 찾아 먼저 쏴요','New mode "Outlaw Hunt": spot the outlaw in the crowd and outdraw them'],['고스트 현상수배: 랭킹에서 "도전" — 그 사람 최고 판의 움직임과 결투 (하루 한 번)','Ghost bounties: hit "Duel" in the ranking to face a player\'s best match (once a day)'],['랭킹이 현상금($)으로! 판돈을 걸고 이기면 가져가요','Ranking is now a $ bounty — win the pot'],['처음이면 메인화면 "연습" (상대가 쏘지 않는 연습 모드)','New? Try "Practice" (the rival never shoots)'],['필살기 10종 · 새 총잡이 5명 · 카우걸·무도가 새 디자인','10 unique specials · 5 new gunslingers · new looks'],['한방전: 페이크·날씨·도발 · 게이지전: S로 직접 다가가기','Quick draw: fakes, weather, taunts · Gauge: step in with S'],['기마전: 카운트 동안 울타리 병 맞히기(3개=아이템)','Horseback: shoot fence bottles during the count (3 = item)'],['업적 36개 추가 · 밸런스·버그 수정','36 new badges · balance & bug fixes']]],
  ['1.1.0','캐릭터 선택','Choose your fighter',[['결투 전에 캐릭터를 직접 골라요 (무도가·마법사·총잡이)','Pick your fighter before each duel'],['캐릭터마다 장점 하나·단점 하나 특성','Each fighter has one upside and one downside'],['설명서를 3단계 그림 설명으로 쉽게','Simple 3-step how-to with key pictures'],['처음 3판은 눌러야 할 키를 화면에 크게 안내','Big key prompts for your first 3 matches'],['온라인 필살기 힘겨루기가 양쪽에서 똑같이 시작','Online special clashes now start in sync'],['힘겨루기에서 먼저 누르면 바로 패배 대신 +0.25초 손해','Pressing early in a clash costs 0.25 s instead of losing'],['엄폐전 내밀기는 Shift로 통일 · 랭킹은 끝까지 스크롤','Cover: Shift to peek · full scrollable leaderboard']]],['1.0.0','첫 공개','First public release',[['한방전·게이지전·엄폐전·기마전 4개 모드','Four modes: quick draw, gauge, cover, horseback'],['달리는 기마전: 장애물·역마차·아이템','Running horseback: obstacles, stagecoaches, items'],['게이지전 무도가·마법사 10종, 스킨별 공격 연출','10 gauge fighters with their own attacks'],['심장 박동 조준 · 슬로모션 · 상체 회피','Heartbeat aim · slow-mo finish · lean dodge'],['업적 157개 (숨겨진 업적 포함) · 랭킹 · 깃발 뺏기','157 badges · leaderboard · flag capture'],['오리지널 서부 브금 3곡','Three original western tracks']]]];
 let NEWS_OPEN=false;try{NEWS_OPEN=localStorage.getItem('duel-ver')!==VERSION}catch(e){}
 function closeNews(){NEWS_OPEN=false;try{localStorage.setItem('duel-ver',VERSION)}catch(e){}}
@@ -940,7 +946,8 @@ function startMatch(lv){tHint();
 /* 게이지전 상대 조합: 무도가·마법사 같은 직업끼리도 붙음 (같은 스킨끼리는 안 겹침) */
 function gaugePick(){const chs=[0,1].map(()=>Math.random()<.5?'monk':'wizard'),gs=[Math.random()*5|0,Math.random()*5|0];if(chs[0]===chs[1]&&gs[0]===gs[1])gs[1]=(gs[1]+1+(Math.random()*4|0))%5;return{chs,gs}}
 function startRound(setup){
-  setup=setup||{};if(!net.on&&MATCHLD&&setup.a==null&&!setup.chs)setup=Object.assign({},MATCHLD,setup);
+  setup=setup||{};if(!net.on&&MATCHLD&&MATCHLD.src&&round>1&&setup.a==null&&!setup.chs)MATCHLD=Object.assign(resolveLoads(MATCHLD.src[0],MATCHLD.src[1]),{src:MATCHLD.src});
+  if(!net.on&&MATCHLD&&setup.a==null&&!setup.chs)setup=Object.assign({},MATCHLD,setup);
   P.forEach(p=>p.fx='');
   tracers=[];projs=[];parts=[];flashes=[];ULTFX=[];SG=null;RF.bty=null;KI={head:false,ult:false};endSlow();SGpend=null;SGp=[];log=[];earlyLog=null;winner=null;stepN=0;timer=ROUND_TIME;AI={q:[],next:1e18};firstHitDone=false;winKind='';infNote='';
   P.forEach(resetP);
@@ -988,7 +995,7 @@ function input(i,a,t){
   if(a==='step')return;
   if(S==='walk'){
     if(p.foul)return;
-    if(mode==='oneshot'&&!net.on&&(a==='shoot'||a==='turn')&&!(i===1&&(aiLv||GHOST))&&(TUT||(mv('oneshot','matches')||0)<5)){if(now-(p.graceT||0)>700){p.graceT=now;pop(p,L('아직! 10까지 기다려요','Not yet! Wait for TEN'));tone(300,.12,.07,'square',220)}return}
+    if(mode==='oneshot'&&!net.on&&(a==='shoot'||a==='turn')&&!(i===1&&(aiLv||GHOST))&&TUT){if(now-(p.graceT||0)>700){p.graceT=now;pop(p,L('아직! 10까지 기다려요','Not yet! Wait for TEN'));tone(300,.12,.07,'square',220)}return}
     if(stepN<EF()){foulP(p);return}
     if(a==='turn'){if(!p.facing)earlyTurn(p,now);return}
     if(a==='dodge'){doDodge(p,now,t);return}
@@ -1890,11 +1897,11 @@ function beginOnline(){
   document.body.dataset.mode=mode;document.body.dataset.ai='1';
 }
 function hostStart(r){
-  const rl=r>1&&net.ld1?net.ld1:resolveLoads(net.me===0?ST.load:(net.peerLd||{gun:-1,g:-1}),net.me===0?(net.peerLd||{gun:-1,g:-1}):ST.load),a=rl.a,b=rl.b;
+  const rl=resolveLoads(net.me===0?ST.load:(net.peerLd||{gun:-1,g:-1}),net.me===0?(net.peerLd||{gun:-1,g:-1}):ST.load),a=rl.a,b=rl.b;
   if(r===1){net.ld1=rl}
   if(r===1){P[0].wins=0;P[1].wins=0;results=[];history=[];RF.brave=0;RF.pen=0;RF.gm=[]}
   const list=mode==='gauge'?GAUGE_MAPS:mode==='horse'?HORSE_MAPS:WEST_MAPS;
-  const msg={t:'start',mode,round:r,a,b,map:list[Math.floor(Math.random()*list.length)],steps:mode==='cover'?makeSteps(1000,1000):mode==='horse'?makeSteps(700,900):mode==='gauge'?makeSteps(850,0).slice(0,5):oneSteps(),wins:[P[0].wins,P[1].wins],results:results.slice(),seed:Math.random()*1e9|0,cond:mkCond(),chs:(net.ld1||rl).chs,gs:(net.ld1||rl).gs,hc:[Math.floor(Math.random()*5),Math.floor(Math.random()*5)]};
+  const msg={t:'start',mode,round:r,a,b,map:list[Math.floor(Math.random()*list.length)],steps:mode==='cover'?makeSteps(1000,1000):mode==='horse'?makeSteps(700,900):mode==='gauge'?makeSteps(850,0).slice(0,5):oneSteps(),wins:[P[0].wins,P[1].wins],results:results.slice(),seed:Math.random()*1e9|0,cond:mkCond(),chs:rl.chs,gs:rl.gs,hc:[Math.floor(Math.random()*5),Math.floor(Math.random()*5)]};
   msg.fake=mode==='oneshot'?mkFake(msg.steps):null;
   if(mode==='cover'){coverSetup();msg.covers=covers.map(c=>({x:Math.round(c.x),y:Math.round(c.y),type:c.type,w:c.w,h:c.h,hp:COVER_HP,side:c.side}))}
   net.out=net.out.filter(o=>o.d.t!=='start');
@@ -2788,7 +2795,7 @@ function resolveLoads(l0,l1){
   return{a,b,chs:[gOpt(g0).ch,gOpt(g1).ch],gs:[g0%5,g1%5]}}
 function openLoadout(lv,justEdit){LDCTX={lv,edit:!!justEdit,two:!justEdit&&lv==null};LOAD2={gun:-1,g:-1};go('loadout')}
 function ldCycle(which,d){const L0=which?LOAD2:ST.load,k=mode==='gauge'?'g':'gun',n=mode==='gauge'?10:SKINS.length;L0[k]=((L0[k]+1+d)%(n+1)+(n+1))%(n+1)-1;sfx.click&&sfx.click();tone(700+d*80,.05,.05,'triangle');if(!which)saveST()}
-function ldStart(){if(!LDCTX)return;if(LDCTX.edit){go('opp');return}saveST();const lv=LDCTX.lv;MATCHLD=resolveLoads(ST.load,LDCTX.two?LOAD2:null);LDCTX=null;startMatch(lv)}
+function ldStart(){if(!LDCTX)return;if(LDCTX.edit){go('opp');return}saveST();const lv=LDCTX.lv;{const src=[Object.assign({},ST.load),LDCTX.two?Object.assign({},LOAD2):null];MATCHLD=Object.assign(resolveLoads(src[0],src[1]),{src})}LDCTX=null;startMatch(lv)}
 function ldPreview(sel,x,y,sc,now,flip){
   const tmp=Object.assign({},P[0],{i:0,alive:true,facing:true,fx:'',dir:flip?-1:1});const o={now,fall:0,aim:false,armAng:0,drawT:-1e9,lvl:0,fireT:-1e9,stride:0};
   if(sel<0){ctx.save();ctx.globalAlpha=.55;ctx.fillStyle='#1a0e06';ctx.beginPath();ctx.ellipse(x,y-70*sc,32*sc,70*sc,0,0,7);ctx.fill();circ(x,y-160*sc,24*sc);ctx.restore();txt('?',x,y-100*sc,`900 ${60*sc|0}px ${KR}`,'#ffd98a',D,null,5);return}
